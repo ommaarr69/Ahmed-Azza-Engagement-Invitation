@@ -582,6 +582,45 @@ footer {
   font-size: 1.2rem;
 }
 
+.brand-footer {
+  background-color: #f8f4ec;
+  color: var(--olive-dark);
+  text-align: center;
+  padding: 18px 20px 22px;
+}
+
+.brand-footer-text {
+  margin: 0 0 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.5px;
+}
+
+.brand-footer-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(56, 66, 49, 0.22);
+  border-radius: 50%;
+  color: var(--olive-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.brand-icon:hover {
+  background-color: var(--olive-dark);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
 /* SCROLL REVEAL ANIMATIONS */
 /* .reveal {
   opacity: 0;
