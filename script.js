@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   reveals.forEach((el) => revealObserver.observe(el));
 
   // العداد التنازلي
-  const eventDate = new Date("December 4, 2026 16:00:00").getTime();
+  const eventDate = new Date("December 4, 2026 17:00:00").getTime();
   function updateCountdown() {
     const now = new Date().getTime();
     const diff = eventDate - now;
